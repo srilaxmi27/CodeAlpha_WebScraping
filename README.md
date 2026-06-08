@@ -1,31 +1,29 @@
-# CodeAlpha Internship Tasks
+# Task 1 - Web Scraping
 
-## Task 1: Web Scraping
-Performed web scraping using Python and BeautifulSoup.
+## Objective
+Extract data from a website using Python and BeautifulSoup.
 
-Website Used:
+## Website Used
 https://books.toscrape.com/
 
-Data Extracted:
-- Book Titles
-- Prices
+## Tools Used
+- Python
+- Requests
+- BeautifulSoup
+- Pandas
 
-Output:
+## Data Extracted
+- Book Title
+- Price
+
+## Output
+The extracted data is stored in:
+
+books_data.csv
+
+## Project Files
+- scraper.py
 - books_data.csv
 
-## Task 2: Exploratory Data Analysis (EDA)
-
-Performed EDA on the scraped dataset.
-
-Tasks Performed:
-- Explored dataset structure
-- Checked data types
-- Identified missing values
-- Performed statistical analysis
-- Created visualization using histogram
-
-Tools Used:
-- Python
-- Pandas
-- Matplotlib
-- Seaborn
+## Conclusion
+Successfully extracted book information from a public website and created a custom dataset for analysis.
